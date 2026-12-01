@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Pagina di prova</title>
+	<style>
+		* { box-sizing: border-box; }
+		body {
+			min-height: 100vh;
+			margin: 0;
+			display: grid;
+			place-items: center;
+			padding: 24px;
+			background: #f1f5f9;
+			color: #172033;
+			font-family: system-ui, sans-serif;
+		}
+		main {
+			width: min(100%, 620px);
+			padding: 48px 32px;
+			border-radius: 18px;
+			background: white;
+			box-shadow: 0 12px 36px #17203318;
+			text-align: center;
+		}
+		h1 { margin: 0 0 12px; color: #2457c5; }
+		p { color: #596579; line-height: 1.6; }
+		button {
+			margin-top: 16px;
+			padding: 12px 20px;
+			border: 0;
+			border-radius: 8px;
+			background: #2457c5;
+			color: white;
+			font: inherit;
+			cursor: pointer;
+		}
+		button:hover { background: #1948ad; }
+		#risposta { min-height: 1.6em; color: #2457c5; }
+	</style>
+</head>
+<body>
+	<main>
+		<h1>Benvenuto!</h1>
+		<p>Questa è una semplice pagina web di prova, realizzata con HTML, CSS e JavaScript.</p>
+		<button id="prova" type="button">Fai una prova</button>
+		<p id="risposta" aria-live="polite"></p>
+	</main>
+	<script>
+		document.getElementById('prova').addEventListener('click', () => {
+			document.getElementById('risposta').textContent = 'Funziona!';
+		});
+	</script>
+</body>
+</html>
