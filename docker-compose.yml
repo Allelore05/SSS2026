@@ -1,0 +1,20 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: "backend_docker"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/bank.db:/backend/bank.db
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: "frontend_docker"
+    ports:
+      - "4200:4200"
+    depends_on:
+      - backend
